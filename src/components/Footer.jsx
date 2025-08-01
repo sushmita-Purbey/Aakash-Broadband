@@ -5,7 +5,7 @@ const Footer = () => {
       style={{ height: '60px' }}
     >
       <p className="text-sm sm:text-base md:text-lg lg:text-xl text-center">
-        © 2024 AKASH BROADBAND - All rights reserved. Website designed and developed by Artifice Labs
+        © 2024 AKASH BROADBAND - All rights reserved. Website designed and developed by Sushmita Purbey
       </p>
     </footer>
   );
